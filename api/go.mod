@@ -9,7 +9,7 @@ require (
 	github.com/syumai/workers-go v0.36.0
 	go.mongodb.org/mongo-driver v1.17.10
 	golang.org/x/time v0.16.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
